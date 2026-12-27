@@ -1,66 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="AegisGate IDS: Explainable AI Reverse Proxy and SOC Operations Console">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="AegisGate API Gateway IDS: 8 Precision Defense Layers M1 to M8 and PII Redaction Copilot">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090d1f"/>
-      <stop offset="0.55" stop-color="#191c4f"/>
-      <stop offset="1" stop-color="#0b2c44"/>
+    <linearGradient id="splitBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140a1e"/>
+      <stop offset="48%" stop-color="#12112a"/>
+      <stop offset="100%" stop-color="#081b2e"/>
     </linearGradient>
-    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.55" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#fb7185"/>
+    <linearGradient id="crimsonBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#881337" stop-opacity="0.04"/>
     </linearGradient>
-    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.48"/>
-      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    <linearGradient id="cobaltBand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.08"/>
     </linearGradient>
-    <clipPath id="card"><rect width="1200" height="360" rx="28"/></clipPath>
+    <linearGradient id="titleSplit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <clipPath id="clipCanvas">
+      <rect width="1200" height="360" rx="22"/>
+    </clipPath>
   </defs>
+
   <style>
-    text { font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    .float { animation: float 6s ease-in-out infinite; }
-    .late { animation-delay: -3s; }
-    .sweep { transform-origin: 0px 0px; animation: radar 5s linear infinite; }
-    .blip { transform-box: fill-box; transform-origin: center; animation: blip 2.4s ease-in-out infinite; }
-    .blip2 { transform-box: fill-box; transform-origin: center; animation: blip 2.4s ease-in-out infinite 1.1s; }
-    @keyframes float { 50% { transform: translateY(-10px); } }
-    @keyframes radar { to { transform: rotate(360deg); } }
-    @keyframes blip { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.25); } }
+    .sans { font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .layerPulse { animation: layerGlow 3.2s ease-in-out infinite; }
+    .coreBeat { animation: corePulse 2.6s ease-in-out infinite; }
+    @keyframes layerGlow { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 0.95; } }
+    @keyframes corePulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
-      .float, .sweep, .blip, .blip2 { animation: none; }
+      .layerPulse, .coreBeat { animation: none; }
     }
   </style>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="360" fill="url(#bg)"/>
-    <circle class="float" cx="1075" cy="40" r="150" fill="#818cf8" opacity="0.15"/>
-    <circle class="float late" cx="770" cy="365" r="135" fill="#22d3ee" opacity="0.12"/>
-    <circle class="float late" cx="45" cy="25" r="95" fill="#fb7185" opacity="0.11"/>
-    <g stroke="#818cf8" stroke-opacity="0.07" stroke-width="1">
-      <line x1="0" y1="120" x2="1200" y2="120"/>
-      <line x1="0" y1="240" x2="1200" y2="240"/>
-      <line x1="840" y1="0" x2="840" y2="360"/>
+
+  <g clip-path="url(#clipCanvas)">
+    <rect width="1200" height="360" fill="url(#splitBg)"/>
+
+    <!-- Diagonal Crimson-to-Cobalt Split Planes -->
+    <polygon points="0,0 590,0 440,360 0,360" fill="url(#crimsonBand)"/>
+    <polygon points="590,0 1200,0 1200,360 440,360" fill="url(#cobaltBand)"/>
+    <line x1="590" y1="0" x2="440" y2="360" stroke="#fb7185" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="8 8"/>
+
+    <!-- Left Header & Identity -->
+    <rect x="44" y="28" width="212" height="26" rx="13" fill="#4c0519" stroke="#fb7185" stroke-opacity="0.5"/>
+    <text x="150" y="45" class="mono" font-size="11.5" font-weight="700" fill="#fda4af" text-anchor="middle">INLINE REVERSE PROXY :8000</text>
+
+    <text x="44" y="102" class="sans" font-size="48" font-weight="900" fill="#ffffff" letter-spacing="-1">AegisGate <tspan fill="url(#titleSplit)">IDS</tspan></text>
+    <text x="44" y="132" class="sans" font-size="16" fill="#cbd5e1">8 Precision Defense Layers (M1-M8) · TreeSHAP XAI · PII Redaction Copilot</text>
+
+    <!-- API Gateway Core (Top Right) -->
+    <g transform="translate(868 24)">
+      <rect x="0" y="0" width="292" height="114" rx="16" fill="#091628" fill-opacity="0.9" stroke="#38bdf8" stroke-width="2" class="coreBeat"/>
+      <circle cx="28" cy="30" r="7" fill="#38bdf8"/>
+      <text x="46" y="35" class="mono" font-size="13" font-weight="800" fill="#e0f2fe">API GATEWAY CORE</text>
+      <text x="20" y="60" class="mono" font-size="11.5" fill="#93c5fd">Risk = 0.45 ML + 0.35 Beh + 0.20 Rules</text>
+      <text x="20" y="81" class="mono" font-size="11.5" fill="#67e8f9">23 Features · TreeSHAP · DLP Mask</text>
+      <text x="20" y="101" class="mono" font-size="11" fill="#fda4af">ALLOW &lt;0.40 | WARN 0.40+ | BLOCK &gt;=0.70</text>
     </g>
-  </g>
-  <text x="72" y="148" font-size="70" font-weight="800" fill="#ffffff" letter-spacing="-1">AegisGate <tspan fill="url(#ink)">IDS</tspan></text>
-  <text x="74" y="198" font-size="24" fill="#c7d2fe">Explainable AI Reverse Proxy &amp; SOC Operations Console.</text>
-  <g font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">
-    <rect x="74" y="238" width="184" height="40" rx="20" fill="#ffffff" opacity="0.11" stroke="#22d3ee" stroke-opacity="0.35"/>
-    <text x="166" y="264">Hybrid ML + SHAP</text>
-    <rect x="272" y="238" width="188" height="40" rx="20" fill="#ffffff" opacity="0.11" stroke="#818cf8" stroke-opacity="0.35"/>
-    <text x="366" y="264">23-Feature Proxy</text>
-    <rect x="474" y="238" width="184" height="40" rx="20" fill="#ffffff" opacity="0.11" stroke="#fb7185" stroke-opacity="0.35"/>
-    <text x="566" y="264">Trilingual Copilot</text>
-  </g>
-  <g transform="translate(990 182)">
-    <circle r="98" fill="#ffffff" opacity="0.05"/>
-    <circle r="90" fill="none" stroke="url(#ink)" stroke-width="3" opacity="0.8"/>
-    <circle r="60" fill="none" stroke="#818cf8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 5"/>
-    <circle r="30" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2"/>
-    <line x1="-90" y1="0" x2="90" y2="0" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
-    <line x1="0" y1="-90" x2="0" y2="90" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
-    <path class="sweep" d="M0 0 L0 -90 A90 90 0 0 1 78 -45 Z" fill="url(#sweepGrad)"/>
-    <circle class="blip" cx="44" cy="-38" r="6" fill="#fb7185"/>
-    <circle class="blip2" cx="-36" cy="46" r="5" fill="#22d3ee"/>
-    <circle cx="0" cy="0" r="7" fill="#ffffff"/>
+
+    <!-- 8 Precision Defense Layers (M1 through M8) Shield Stack -->
+    <text x="44" y="168" class="mono" font-size="12" font-weight="700" fill="#93c5fd" letter-spacing="1">M1 - M8 PRECISION DEFENSE STACK</text>
+
+    <!-- Row 1: M1 - M4 -->
+    <g class="layerPulse">
+      <rect x="44" y="182" width="184" height="58" rx="10" fill="#210d24" stroke="#f43f5e" stroke-width="1.5"/>
+      <text x="58" y="204" class="mono" font-size="12" font-weight="800" fill="#fb7185">M1</text>
+      <text x="86" y="204" class="sans" font-size="13" font-weight="700" fill="#ffffff">Allow &amp; Ban Gate</text>
+      <text x="58" y="226" class="mono" font-size="10.5" fill="#fda4af">CIDR Quarantine</text>
+
+      <rect x="240" y="182" width="184" height="58" rx="10" fill="#1e1230" stroke="#e879f9" stroke-width="1.5"/>
+      <text x="254" y="204" class="mono" font-size="12" font-weight="800" fill="#f0abfc">M2</text>
+      <text x="282" y="204" class="sans" font-size="13" font-weight="700" fill="#ffffff">Honeypot &amp; Rules</text>
+      <text x="254" y="226" class="mono" font-size="10.5" fill="#f5d0fe">/.env Decoys + Regex</text>
+
+      <rect x="436" y="182" width="184" height="58" rx="10" fill="#171636" stroke="#a78bfa" stroke-width="1.5"/>
+      <text x="450" y="204" class="mono" font-size="12" font-weight="800" fill="#c4b5fd">M3</text>
+      <text x="478" y="204" class="sans" font-size="13" font-weight="700" fill="#ffffff">Bot &amp; Auth Guard</text>
+      <text x="450" y="226" class="mono" font-size="10.5" fill="#ddd6fe">Scanners &amp; Stuffing</text>
+
+      <rect x="632" y="182" width="184" height="58" rx="10" fill="#0f1d38" stroke="#818cf8" stroke-width="1.5"/>
+      <text x="646" y="204" class="mono" font-size="12" font-weight="800" fill="#a5b4fc">M4</text>
+      <text x="674" y="204" class="sans" font-size="13" font-weight="700" fill="#ffffff">Rate Limiter</text>
+      <text x="646" y="226" class="mono" font-size="10.5" fill="#c7d2fe">50 req / 60s HTTP 429</text>
+    </g>
+
+    <!-- Row 2: M5 - M8 -->
+    <g class="layerPulse">
+      <rect x="44" y="254" width="184" height="58" rx="10" fill="#121a35" stroke="#60a5fa" stroke-width="1.5"/>
+      <text x="58" y="276" class="mono" font-size="12" font-weight="800" fill="#93c5fd">M5</text>
+      <text x="86" y="276" class="sans" font-size="13" font-weight="700" fill="#ffffff">Multi-Pass Decode</text>
+      <text x="58" y="298" class="mono" font-size="10.5" fill="#bfdbfe">URL/Hex/B64/Unicode</text>
+
+      <rect x="240" y="254" width="184" height="58" rx="10" fill="#0c203b" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="254" y="276" class="mono" font-size="12" font-weight="800" fill="#7dd3fc">M6</text>
+      <text x="282" y="276" class="sans" font-size="13" font-weight="700" fill="#ffffff">23-Feature Engine</text>
+      <text x="254" y="298" class="mono" font-size="10.5" fill="#bae6fd">Entropy + Behavior</text>
+
+      <rect x="436" y="254" width="184" height="58" rx="10" fill="#0a2340" stroke="#22d3ee" stroke-width="1.5"/>
+      <text x="450" y="276" class="mono" font-size="12" font-weight="800" fill="#67e8f9">M7</text>
+      <text x="478" y="276" class="sans" font-size="13" font-weight="700" fill="#ffffff">RF + IsoForest ML</text>
+      <text x="450" y="298" class="mono" font-size="10.5" fill="#a5f3fc">6 Classes + Zero-Day</text>
+
+      <rect x="632" y="254" width="184" height="58" rx="10" fill="#092738" stroke="#2dd4bf" stroke-width="1.5"/>
+      <text x="646" y="276" class="mono" font-size="12" font-weight="800" fill="#5eead4">M8</text>
+      <text x="674" y="276" class="sans" font-size="13" font-weight="700" fill="#ffffff">TreeSHAP &amp; DLP</text>
+      <text x="646" y="298" class="mono" font-size="10.5" fill="#99f6e4">XAI + Leak Filter</text>
+    </g>
+
+    <!-- Connector Lines from M4/M8 to Core & Copilot -->
+    <path d="M816 211 L844 211 L844 82 L868 82" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M816 283 L868 283" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+
+    <!-- PII Redaction Copilot Module (Bottom Right) -->
+    <g transform="translate(868 158)">
+      <rect x="0" y="0" width="292" height="154" rx="16" fill="#0d1329" fill-opacity="0.94" stroke="#f43f5e" stroke-opacity="0.7" stroke-width="1.8"/>
+      <rect x="18" y="16" width="256" height="24" rx="6" fill="#4c0519"/>
+      <text x="146" y="32" class="mono" font-size="11.5" font-weight="800" fill="#fda4af" text-anchor="middle">PII REDACTION COPILOT</text>
+
+      <text x="18" y="60" class="mono" font-size="11" fill="#e2e8f0">Step 0: Prompt-Injection Shield</text>
+      <text x="18" y="80" class="mono" font-size="11" fill="#7dd3fc">Step 1-3: 3,000 Intents + SQLite</text>
+      <text x="18" y="100" class="mono" font-size="11" fill="#5eead4">Redactor: JWT / Keys / Card / IP</text>
+      <text x="18" y="120" class="mono" font-size="11" fill="#c4b5fd">Step 4: Gemini 2.0 Flash + Tools</text>
+      <text x="18" y="140" class="mono" font-size="10.5" fill="#94a3b8">EN · தமிழ் · Tanglish | Telegram SOC</text>
+    </g>
+
+    <!-- Bottom Caption Strip -->
+    <text x="44" y="340" class="mono" font-size="11" fill="#94a3b8">data/README.md Seed-Grouped Splits (train/val/calib/test/unseen_mutations) · Zero Leakage Verified</text>
   </g>
 </svg>
