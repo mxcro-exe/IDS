@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="AegisGate IDS: Explainable AI Reverse Proxy and SOC Operations Console">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d1f"/>
+      <stop offset="0.55" stop-color="#191c4f"/>
+      <stop offset="1" stop-color="#0b2c44"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="360" rx="28"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .float { animation: float 6s ease-in-out infinite; }
+    .late { animation-delay: -3s; }
+    .sweep { transform-origin: 0px 0px; animation: radar 5s linear infinite; }
+    .blip { transform-box: fill-box; transform-origin: center; animation: blip 2.4s ease-in-out infinite; }
+    .blip2 { transform-box: fill-box; transform-origin: center; animation: blip 2.4s ease-in-out infinite 1.1s; }
+    @keyframes float { 50% { transform: translateY(-10px); } }
+    @keyframes radar { to { transform: rotate(360deg); } }
+    @keyframes blip { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.25); } }
+    @media (prefers-reduced-motion: reduce) {
+      .float, .sweep, .blip, .blip2 { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <circle class="float" cx="1075" cy="40" r="150" fill="#818cf8" opacity="0.15"/>
+    <circle class="float late" cx="770" cy="365" r="135" fill="#22d3ee" opacity="0.12"/>
+    <circle class="float late" cx="45" cy="25" r="95" fill="#fb7185" opacity="0.11"/>
+    <g stroke="#818cf8" stroke-opacity="0.07" stroke-width="1">
+      <line x1="0" y1="120" x2="1200" y2="120"/>
+      <line x1="0" y1="240" x2="1200" y2="240"/>
+      <line x1="840" y1="0" x2="840" y2="360"/>
+    </g>
+  </g>
+  <text x="72" y="148" font-size="70" font-weight="800" fill="#ffffff" letter-spacing="-1">AegisGate <tspan fill="url(#ink)">IDS</tspan></text>
+  <text x="74" y="198" font-size="24" fill="#c7d2fe">Explainable AI Reverse Proxy &amp; SOC Operations Console.</text>
+  <g font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">
+    <rect x="74" y="238" width="184" height="40" rx="20" fill="#ffffff" opacity="0.11" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <text x="166" y="264">Hybrid ML + SHAP</text>
+    <rect x="272" y="238" width="188" height="40" rx="20" fill="#ffffff" opacity="0.11" stroke="#818cf8" stroke-opacity="0.35"/>
+    <text x="366" y="264">23-Feature Proxy</text>
+    <rect x="474" y="238" width="184" height="40" rx="20" fill="#ffffff" opacity="0.11" stroke="#fb7185" stroke-opacity="0.35"/>
+    <text x="566" y="264">Trilingual Copilot</text>
+  </g>
+  <g transform="translate(990 182)">
+    <circle r="98" fill="#ffffff" opacity="0.05"/>
+    <circle r="90" fill="none" stroke="url(#ink)" stroke-width="3" opacity="0.8"/>
+    <circle r="60" fill="none" stroke="#818cf8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle r="30" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2"/>
+    <line x1="-90" y1="0" x2="90" y2="0" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+    <line x1="0" y1="-90" x2="0" y2="90" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+    <path class="sweep" d="M0 0 L0 -90 A90 90 0 0 1 78 -45 Z" fill="url(#sweepGrad)"/>
+    <circle class="blip" cx="44" cy="-38" r="6" fill="#fb7185"/>
+    <circle class="blip2" cx="-36" cy="46" r="5" fill="#22d3ee"/>
+    <circle cx="0" cy="0" r="7" fill="#ffffff"/>
+  </g>
+</svg>
